@@ -1,0 +1,15 @@
+{
+  "name": "dokuwiki-plugin-markdownimport",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Development tests for the DokuWiki Markdown Import plugin",
+  "scripts": {
+    "test": "node --test tests/js/*.test.js",
+    "test:php": "php tests/php/action_test.php",
+    "lint": "node --check script.js && php -l action.php && php -l conf/default.php && php -l conf/metadata.php"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "GPL-2.0-or-later"
+}

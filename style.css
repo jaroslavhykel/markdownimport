@@ -1,0 +1,24 @@
+.markdownimport-dialog {
+    border: 1px solid #888;
+    border-radius: 0.35rem;
+    max-width: 38rem;
+    padding: 1rem;
+    width: 90%;
+}
+
+.markdownimport-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.markdownimport-dialog textarea {
+    box-sizing: border-box;
+    min-height: 12rem;
+    width: 100%;
+}
+
+.markdownimport-dialog__actions {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: flex-end;
+    margin-top: 0.75rem;
+}
