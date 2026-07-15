@@ -74,6 +74,14 @@ namespace {
         return $plugin;
     }
 
+    /** @return array<string, string> */
+    function loadLanguageFile(string $path): array
+    {
+        $lang = [];
+        require $path;
+        return $lang;
+    }
+
     $plugin = plugin();
     $handler = new EventHandler();
     $plugin->register($handler);
@@ -103,6 +111,16 @@ namespace {
     $event = new Event('invalid');
     plugin()->handleToolbar($event, null);
     check($event->data === 'invalid', 'Invalid toolbar data should be ignored');
+
+    $pluginRoot = dirname(__DIR__, 2);
+    $english = loadLanguageFile($pluginRoot . '/lang/en/lang.php');
+    $german = loadLanguageFile($pluginRoot . '/lang/de/lang.php');
+    $englishSettings = loadLanguageFile($pluginRoot . '/lang/en/settings.php');
+    $germanSettings = loadLanguageFile($pluginRoot . '/lang/de/settings.php');
+    check(array_keys($german) === array_keys($english), 'German UI translation keys should match English');
+    check(array_keys($germanSettings) === array_keys($englishSettings), 'German setting keys should match English');
+    check($german['button_import'] === 'MD importieren', 'Expected German import label');
+    check($german['button_paste'] === 'MD einfügen', 'Expected German clipboard label');
 
     echo "PHP action tests passed\n";
 }

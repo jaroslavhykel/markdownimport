@@ -2,6 +2,10 @@
 
 All notable changes are documented here.
 
+## 1.0.4 - 2026-07-15
+
+- Add German localization for toolbar actions, messages, fallback dialog, and configuration settings.
+
 ## 1.0.3 - 2026-07-10
 
 - Convert Markdown inline code to DokuWiki `''code''` syntax instead of inline `<code>` tags.

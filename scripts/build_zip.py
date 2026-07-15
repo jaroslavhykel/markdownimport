@@ -5,7 +5,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 
 ROOT = Path(__file__).resolve().parent.parent
-OUTPUT = ROOT / "dist" / "markdownimport-1.0.3.zip"
+OUTPUT = ROOT / "dist" / "markdownimport-1.0.4.zip"
 INCLUDED = (
     "action.php",
     "plugin.info.txt",

@@ -15,7 +15,7 @@ The installed plugin has no Composer, Node.js, CDN, or other runtime dependency.
 
 ### Extension Manager / ZIP
 
-1. Build or download `markdownimport-1.0.3.zip`.
+1. Build or download `markdownimport-1.0.4.zip`.
 2. In DokuWiki, open **Admin → Extension Manager → Manual Install**.
 3. Upload the ZIP file.
 4. Confirm that the plugin directory is `lib/plugins/markdownimport/`.
@@ -45,6 +45,8 @@ Settings are available in DokuWiki's Configuration Manager.
 | `raw_html_mode` | `text` | Preserves raw HTML as inert visible text. This is the only supported mode. |
 
 ## Supported Markdown
+
+The user interface and configuration labels are available in English, Czech, and German.
 
 The converter supports ATX and Setext headings, paragraphs, soft and hard line breaks, bold, italic, combined emphasis, strikethrough, inline code using DokuWiki `''code''` syntax, escaped Markdown characters, unordered and ordered nested lists, continued list items, task lists, blockquotes, horizontal rules, inline links, URL/email autolinks, bare HTTP(S) URLs, images, indented code, backtick/tilde fenced code with optional language, and GFM tables including escaped pipes and alignment hints.
 
@@ -90,7 +92,7 @@ Create the distributable ZIP from the repository root (Python 3 is used only for
 ./scripts/build-zip.sh
 ```
 
-The artifact is written to `dist/markdownimport-1.0.3.zip` and contains a top-level `markdownimport/` directory suitable for the Extension Manager.
+The artifact is written to `dist/markdownimport-1.0.4.zip` and contains a top-level `markdownimport/` directory suitable for the Extension Manager.
 
 ## Manual test scenario
 
@@ -100,7 +102,7 @@ The artifact is written to `dist/markdownimport-1.0.3.zip` and contains a top-le
 4. Select existing text and import the same file again; verify replacement and repeated-file selection.
 5. Copy Markdown, click **Paste MD**, and verify conversion and insertion.
 6. Deny clipboard permission and verify the manual paste dialog, its Cancel action, and keyboard focus.
-7. Repeat with English and Czech DokuWiki UI languages.
+7. Repeat with English, Czech, and German DokuWiki UI languages.
 8. Repeat in current Firefox and Chromium.
 9. Verify configured button hiding, size rejection, unsupported extensions, an empty clipboard, and cancellation of the file picker.
 10. Import Markdown containing `<script>`, event-handler attributes, `[[...]]`, `{{...}}`, and code fences; verify inert output and unchanged code content.

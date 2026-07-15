@@ -1,7 +1,7 @@
 base   markdownimport
-author Markdown Import contributors
+author Jaroslav Hykel
 email  jaroslav.hykel@email.cz
-date   2026-07-10
+date   2026-07-15
 name   Markdown Import
 desc   Imports Markdown files or clipboard text into the DokuWiki editor
-url    https://www.dokuwiki.org/plugin:markdownimport
+url    https://github.com/jaroslavhykel/markdownimport
